@@ -1,4 +1,4 @@
-# AgenticOCR — FastAPI Agentic OCR
+# AgenticOCR - FastAPI Agentic OCR
 
 [![Python](https://img.shields.io/badge/python-3.9%20|%203.10%20|%203.11-blue)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
