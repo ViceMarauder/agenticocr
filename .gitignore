@@ -1,0 +1,6 @@
+.venv
+__pycache__
+.env
+cache/
+.commandcode
+README_AGENTIC.md

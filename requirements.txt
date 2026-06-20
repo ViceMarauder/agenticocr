@@ -1,0 +1,13 @@
+PyMuPDF
+azure-storage-blob
+fastapi[all]
+langgraph
+onnxtr[cpu-headless]
+openai
+opencv-python-headless
+pillow
+pytesseract
+python-doctr[torch]
+python-docx
+python-dotenv
+uvicorn
